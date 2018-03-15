@@ -2,6 +2,8 @@ This page summarizes the history of LLVM targets since LLVM 3.5.0 released in 20
 
 LLVM has two kinds of targets: default and experimental. All targets have subdirectory under `lib/Target`. Default targets are those listed in `LLVM_ALL_TARGETS` variable in toplevel `CMakeLists.txt` file. Experimental targets are those which aren't. Before LLVM 3.8.0 LLVM used autoconf build system instead of CMake, and default targets were listed in `ALL_TARGETS` variable in toplevel `configure` file.
 
+Starting from LLVM 4.0, LLVM adopted a [new versioning scheme](http://blog.llvm.org/2016/12/llvms-new-versioning-scheme.html) that fixes the minor version to 0.
+
 ## Default targets
 
 | Version | Default targets |
