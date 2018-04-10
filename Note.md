@@ -2,6 +2,9 @@ Machine learning
 * https://github.com/Microsoft/MMdnn
 * https://github.com/facebookresearch/TensorComprehensions
 
+Swift
+* https://github.com/sleekbyte/tailor
+
 Go
 * https://github.com/motemen/gore
 * https://github.com/tomnomnom/gron
