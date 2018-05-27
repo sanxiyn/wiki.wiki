@@ -1,7 +1,7 @@
 News
-* [Hacker News](https://news.ycombinator.com/)
-* [Lobsters](https://lobste.rs/)
-* [reddit](https://www.reddit.com/)
+* [Hacker News](https://news.ycombinator.com/) ([sanxiyn](https://news.ycombinator.com/user?id=sanxiyn))
+* [Lobsters](https://lobste.rs/) ([sanxiyn](https://lobste.rs/u/sanxiyn))
+* [reddit](https://www.reddit.com/) ([sanxiyn](https://www.reddit.com/user/sanxiyn/))
 
 SNS
 * [Facebook](https://www.facebook.com/)
