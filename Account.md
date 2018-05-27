@@ -11,3 +11,8 @@ SNS
 Portal
 * [Google](https://www.google.com/)
 * [Naver](https://www.google.com/)
+
+Crowdfunding
+* [Indiegogo](https://www.indiegogo.com/)
+* [Kickstarter](https://www.kickstarter.com/) ([sanxiyn](https://www.kickstarter.com/profile/sanxiyn))
+* [Patreon](https://www.patreon.com/) ([sanxiyn](https://www.patreon.com/sanxiyn))
