@@ -10,7 +10,7 @@ SNS
 
 Portal
 * [Google](https://www.google.com/)
-* [Naver](https://www.google.com/)
+* [Naver](https://www.naver.com/)
 
 Crowdfunding
 * [Indiegogo](https://www.indiegogo.com/)
