@@ -16,3 +16,7 @@ Crowdfunding
 * [Indiegogo](https://www.indiegogo.com/)
 * [Kickstarter](https://www.kickstarter.com/) ([sanxiyn](https://www.kickstarter.com/profile/sanxiyn))
 * [Patreon](https://www.patreon.com/) ([sanxiyn](https://www.patreon.com/sanxiyn))
+
+Prediction
+* [Good Judgment](https://www.gjopen.com/)
+* [Metaculus](https://www.metaculus.com/)
