@@ -3,6 +3,10 @@ News
 * [Lobsters](https://lobste.rs/) ([sanxiyn](https://lobste.rs/u/sanxiyn))
 * [reddit](https://www.reddit.com/) ([sanxiyn](https://www.reddit.com/user/sanxiyn/))
 
+Content
+* [GitHub](https://github.com/) ([sanxiyn](https://github.com/sanxiyn))
+* [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) ([sanxiyn](https://en.wikipedia.org/wiki/User:Sanxiyn))
+
 SNS
 * [Facebook](https://www.facebook.com/)
 * [Instagram](https://www.instagram.com/)
