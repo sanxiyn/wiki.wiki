@@ -7,6 +7,10 @@ Content
 * [GitHub](https://github.com/) ([sanxiyn](https://github.com/sanxiyn))
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) ([sanxiyn](https://en.wikipedia.org/wiki/User:Sanxiyn))
 
+Cloud
+* [Scaleway](https://www.scaleway.com/)
+* [Packet](https://www.packet.com/)
+
 SNS
 * [Facebook](https://www.facebook.com/)
 * [Instagram](https://www.instagram.com/)
