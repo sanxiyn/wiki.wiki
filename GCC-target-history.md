@@ -12,5 +12,5 @@ Starting from GCC 5, GCC adopted a new versioning scheme that sets the minor ver
 | 5.1.0 | nvptx added ([r217295](https://gcc.gnu.org/viewcvs/gcc?view=revision&revision=217295)), visium added ([r219219](https://gcc.gnu.org/viewcvs/gcc?view=revision&revision=219219)), picochip removed, score removed |
 | 6.1.0 | ft32 added ([r223261](https://gcc.gnu.org/viewcvs/gcc?view=revision&revision=223261)) |
 | 7.1.0 | riscv added ([r245224](https://gcc.gnu.org/viewcvs/gcc?view=revision&revision=245224)), mep removed |
-| 8.1.0 | powerpcspe added |
+| 8.1.0 | powerpcspe added ([r248429](https://gcc.gnu.org/viewcvs/gcc?view=revision&revision=248429)) |
 | 9.1.0 | csky added ([r263628](https://gcc.gnu.org/viewcvs/gcc?view=revision&revision=263628)), gcn added ([r268022](https://gcc.gnu.org/viewcvs/gcc?view=revision&revision=268022)), or1k added ([r265963](https://gcc.gnu.org/viewcvs/gcc?view=revision&revision=265963)) |
