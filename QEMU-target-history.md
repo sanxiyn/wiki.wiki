@@ -10,3 +10,4 @@ QEMU targets have subdirectory under `target`. Before QEMU 2.9.0 these were topl
 | 2.2.0 | tricore added ([48e06fe](https://github.com/qemu/qemu/commit/48e06fe)) |
 | 2.5.0 | tilegx added ([2cb154b](https://github.com/qemu/qemu/commit/2cb154b)) |
 | 2.9.0 | hppa added, nios2 added ([032c76b](https://github.com/qemu/qemu/commit/032c76b)) |
+| 2.12.0 | riscv added ([dc5bd18](https://github.com/qemu/qemu/commit/dc5bd18)) |
